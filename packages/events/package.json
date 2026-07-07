@@ -1,6 +1,6 @@
 {
   "name": "@obh/events",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Boring Postgres-backed event outbox + dispatcher. 'this happened', stored reliably and delivered safely.",
   "license": "MIT",
   "main": "dist/index.js",
